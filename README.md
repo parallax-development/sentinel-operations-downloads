@@ -10,6 +10,6 @@ Clan air wings are available at **HQ / Air wing**. Deploy your fleet, send the R
 
 Visit **Clan airfield / Apron** at port to walk through your maintenance hangar and see the clan aircraft on the flight line.
 
-Walk into the boarding lift at your berth. Press E to ride to Resolute, Wayfarer or Headland. When the gate opens, cross the plate and press E to board. Choose a battle aboard the ship.
+Choose a berth on the island chart. Walk the harbor in full screen and press Tab for navigation. Order supplies at clan HQ. Take a boarding lift and walk onto your campaign ship to deploy.
 
 [Release notes and previous versions](https://github.com/parallax-development/sentinel-operations-downloads/releases)
