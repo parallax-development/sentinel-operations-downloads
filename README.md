@@ -6,4 +6,6 @@ Play the Windows naval campaign solo or join the live multiplayer world. Each cl
 
 Extract the entire ZIP, open the **Sentinel Operations** folder and run **SentinelNavalEngine.exe**. Select **Multiplayer** to claim an open port or enter a friend's clan invitation. Returning members arrive at their clan's port.
 
+Clan air wings are available at **HQ / Air wing**. Deploy your fleet, send the RQ-4 to survey an island, then use the carrier’s Island Airbase terminal to direct your aircraft.
+
 [Release notes and previous versions](https://github.com/parallax-development/sentinel-operations-downloads/releases)
