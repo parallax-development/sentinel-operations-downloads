@@ -15,3 +15,5 @@ Choose a berth on the island chart. Walk the harbor in full screen and press Tab
 [Release notes and previous versions](https://github.com/parallax-development/sentinel-operations-downloads/releases)
 
 The crew uniforms, character proportions and walking animations were updated in 0.10.191.
+
+In 0.10.192, shore parties, vehicle drivers and aircraft crews use the same character style as the player.
