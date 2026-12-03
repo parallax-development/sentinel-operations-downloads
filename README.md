@@ -13,3 +13,5 @@ Visit **Clan airfield / Apron** at port to walk through your maintenance hangar 
 Choose a berth on the island chart. Walk the harbor in full screen and press Tab for navigation. Order supplies at clan HQ. Take a boarding lift and walk onto your campaign ship to deploy.
 
 [Release notes and previous versions](https://github.com/parallax-development/sentinel-operations-downloads/releases)
+
+The crew uniforms, character proportions and walking animations were updated in 0.10.191.
