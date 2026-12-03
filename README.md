@@ -8,4 +8,6 @@ Extract the entire ZIP, open the **Sentinel Operations** folder and run **Sentin
 
 Clan air wings are available at **HQ / Air wing**. Deploy your fleet, send the RQ-4 to survey an island, then use the carrier’s Island Airbase terminal to direct your aircraft.
 
+Visit **Clan airfield / Apron** at port to walk through your maintenance hangar and see the clan aircraft on the flight line.
+
 [Release notes and previous versions](https://github.com/parallax-development/sentinel-operations-downloads/releases)
