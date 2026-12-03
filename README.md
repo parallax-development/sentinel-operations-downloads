@@ -10,6 +10,6 @@ Clan air wings are available at **HQ / Air wing**. Deploy your fleet, send the R
 
 Visit **Clan airfield / Apron** at port to walk through your maintenance hangar and see the clan aircraft on the flight line.
 
-Explore the multiplayer waterfront on foot. Hold right click to zoom, hold Alt to use the sidebar and press F9 for the shoulder camera.
+Walk the gangway onto Resolute, Wayfarer or Headland. Choose a battle from aboard your ship and join that vessel at sea.
 
 [Release notes and previous versions](https://github.com/parallax-development/sentinel-operations-downloads/releases)
