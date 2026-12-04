@@ -19,3 +19,5 @@ The crew uniforms, character proportions and walking animations were updated in 
 In 0.10.192, shore parties, vehicle drivers and aircraft crews use the same character style as the player.
 
 In 0.10.193, the multiplayer harbor registry leads new clan members to headquarters. The base guide and custom pier signs connect the stores counter, shuttle stops and boarding lifts.
+
+In 0.10.194, Esc opens a 3D map of the current island or clan harbor. Ship and aircraft markers use their positions in the game. Use the fleet, pier and airfield views to inspect them up close.
