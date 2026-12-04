@@ -23,3 +23,5 @@ In 0.10.193, the multiplayer harbor registry leads new clan members to headquart
 In 0.10.194, Esc opens a 3D map of the current island or clan harbor. Ship and aircraft markers use their positions in the game. Use the fleet, pier and airfield views to inspect them up close.
 
 In 0.10.195, the Night Watch Holotable fills the Esc menu. The glowing coastline and relief contours follow the current scene. Map, Manual, Game and Options sit above the chart, with view controls, unit counts and Resume below.
+
+In 0.10.196, the multiplayer Harbor Registry shows all four named ports on the live island with their availability and clan tags. Choose a port on the chart to set up your clan, or join with an invitation code.
