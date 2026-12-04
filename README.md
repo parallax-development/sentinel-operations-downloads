@@ -17,3 +17,5 @@ Choose a berth on the island chart. Walk the harbor in full screen and press Tab
 The crew uniforms, character proportions and walking animations were updated in 0.10.191.
 
 In 0.10.192, shore parties, vehicle drivers and aircraft crews use the same character style as the player.
+
+In 0.10.193, the multiplayer harbor registry leads new clan members to headquarters. The base guide and custom pier signs connect the stores counter, shuttle stops and boarding lifts.
