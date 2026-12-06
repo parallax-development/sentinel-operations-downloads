@@ -2,11 +2,11 @@
 
 Play the Windows naval campaign solo or join the live multiplayer world. Each clan has a home port, an HQ and a fleet.
 
-[Download the Windows game (ZIP)](https://github.com/parallax-development/sentinel-operations-downloads/releases/latest/download/Sentinel-Operations-Windows.zip)
+[Download Sentinel Operations for Windows](https://github.com/parallax-development/sentinel-operations-downloads/releases/latest/download/Sentinel-Operations-Setup.msi)
 
-Extract the entire ZIP, open the **Sentinel Operations** folder and run **SentinelNavalEngine.exe**. Select **Multiplayer** to claim an open port or enter a friend's clan invitation. Returning members arrive at their clan's port.
+Run **Sentinel-Operations-Setup.msi** once, then open **Sentinel Operations** from the desktop or Start menu. Solo play, the globe campaign and multiplayer share the same game application. Select **Multiplayer** to claim an open port or enter a friend's clan invitation. Returning members arrive at their clan's port.
 
-Clan air wings are available at **HQ / Air wing**. Deploy your fleet, send the RQ-4 to survey an island, then use the carrier’s Island Airbase terminal to direct your aircraft.
+In clan HQ, open **Fleet Outfitting**, choose the carrier, and select an aircraft by tail number. **Edit weapons** shows compatible equipment, stock and cost. Confirm your changes to load them aboard.
 
 Visit **Clan airfield / Apron** at port to walk through your maintenance hangar and see the clan aircraft on the flight line.
 
