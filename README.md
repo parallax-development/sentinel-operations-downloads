@@ -27,3 +27,7 @@ In 0.10.195, the Night Watch Holotable fills the Esc menu. The glowing coastline
 In 0.10.196, the multiplayer Harbor Registry shows all four named ports on the live island with their availability and clan tags. Choose a port on the chart to set up your clan, or join with an invitation code.
 
 In 0.10.197, Multiplayer waits for you to choose a personal arrival every time. Select a pier on any island and press Spawn here, or enter your clan HQ. Your fleet stays at its registered berth.
+
+### Ship supply workbench
+
+At the clan HQ supply counter, choose a ship and preview the quantity aboard, order cost and remaining clan balance before confirming. In Fleet Outfitting, use **Edit weapons** to compare the actual aircraft with its planned loadout.
