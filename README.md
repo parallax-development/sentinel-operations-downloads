@@ -31,3 +31,7 @@ In 0.10.197, Multiplayer waits for you to choose a personal arrival every time. 
 ### Ship supply workbench
 
 At the clan HQ supply counter, choose a ship and preview the quantity aboard, order cost and remaining clan balance before confirming. In Fleet Outfitting, use **Edit weapons** to compare the actual aircraft with its planned loadout.
+
+### Ship design from the main menu
+
+Open **Ship design** on the title screen to preview all three hulls, deck mounts and paint. Apply a design to your docked clan ship or use the same editor at the HQ design table.
