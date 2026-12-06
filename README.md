@@ -35,3 +35,7 @@ At the clan HQ supply counter, choose a ship and preview the quantity aboard, or
 ### Ship design from the main menu
 
 Open **Ship design** and select Resolute to choose Original, Breakwater, Signal Bridge or Twin Watch on the **Bridge** tab. Preview deck mounts and paint for all three hulls and apply changes while your fleet is docked.
+
+### Multiplayer aircraft audio and motion
+
+Version 0.10.203 smooths fleet movement through uneven match updates and brings campaign aircraft engines into multiplayer. Sea ambience and master volume can still be adjusted separately.
