@@ -39,3 +39,7 @@ Open **Ship design** and select Resolute to choose Original, Breakwater, Signal 
 ### Multiplayer aircraft audio and motion
 
 Version 0.10.203 smooths fleet movement through uneven match updates and brings campaign aircraft engines into multiplayer. Sea ambience and master volume can still be adjusted separately.
+
+### Carrier launch hold
+
+In 0.10.231, use **HOLD ALL** at any bridge flight console to pause carrier launches. Select aircraft and plot their departures in the carrier menu. Press **HOLD ALL** again to release the queued flights with their routes intact.
