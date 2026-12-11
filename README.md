@@ -57,3 +57,6 @@ The bridge wings, passage windows, stairwell and chart office have been refitted
 
 ### Ship controls and shore-party equipment
 Ship switches keep the selected setting during multiplayer confirmation. Shore-party leaders and riflemen carry remodeled carbines, and specialists carry a distinct launcher in their stowed and shouldered poses.
+
+### Carrier lift landings and window passages
+All seven personnel lift landings now have wall-mounted signs and call buttons. The sloped lining beneath the chart-deck windows meets the bulkheads at both ends of the port and starboard passages.
