@@ -72,3 +72,6 @@ Hover over the missile chart for distance and range status. The chart shows isla
 
 ### Wayfarer campaign save compatibility
 The destroyer range chart and shared 10-second reload now support existing campaign saves, including saves made with 0.10.239.
+
+### Carrier MH-60R Seahawk
+The MH-60R now uses Aviation Gazetteer's free Seahawk model with folding rotors and tail, custom squadron markings and carrier-configured equipment.
