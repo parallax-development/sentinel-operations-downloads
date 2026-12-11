@@ -66,3 +66,6 @@ Drag any Esc map to pan, scroll to zoom, and press Home to recenter. The fleet, 
 
 ### Wayfarer missile terminal and destroyer refit
 Mark a point on Wayfarer’s chart, choose a missile and review readiness before launching. The fitted wheelhouse is visible in harbor and fleet views, the keel plating is closed and the upper bridge stair trim fits the doorway.
+
+### Wayfarer range chart and shared reload
+Hover over the missile chart for distance and range status. The chart shows island contours and the 20 km boundary. All stations share a 10-second reload after each successful launch.
