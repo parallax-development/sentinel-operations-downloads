@@ -93,3 +93,6 @@ Wayfarer has square-mounted terminals and a closed stairwell door surround. The 
 
 ### Seahawk flight and Wayfarer seakeeping
 Fleet One and Harbor One move smoothly between multiplayer updates. Wayfarer follows swells beneath the bow, stern and beam, carrying its bridge and helicopter pad with the hull.
+
+### Bridge watch and Seahawk cabin
+Wayfarer has upright bridge instruments, Headland rides the swell, and the Seahawk has a fitted cabin. Each bridge has a fleet-arrival speaker with a personal mute control. Arrivals are always recorded in the ship log.
