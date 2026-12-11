@@ -51,3 +51,6 @@ In 0.10.232, set carrier base defense to **Automatic** and arm an AA bank to cov
 ### Campaign and carrier update
 
 Open Campaign to start or continue the selected quadrant. Fleet & crew and Clan & harbors group the remaining operations. Flight crews now walk up from the carrier stairwell, and the interior has new sea-green and ivory paint.
+
+### Resolute carrier model update
+The bridge wings, passage windows, stairwell and chart office have been refitted. Aircraft lifts now have clear decks. Press E at the lift edge to call it, or press E aboard to ride. Launch crews come up through the carrier tower.
