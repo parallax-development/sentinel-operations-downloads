@@ -54,3 +54,6 @@ Open Campaign to start or continue the selected quadrant. Fleet & crew and Clan 
 
 ### Resolute carrier model update
 The bridge wings, passage windows, stairwell and chart office have been refitted. Aircraft lifts now have clear decks. Press E at the lift edge to call it, or press E aboard to ride. Launch crews come up through the carrier tower.
+
+### Ship controls and shore-party equipment
+Ship switches keep the selected setting during multiplayer confirmation. Shore-party leaders and riflemen carry remodeled carbines, and specialists carry a distinct launcher in their stowed and shouldered poses.
