@@ -63,3 +63,6 @@ All seven personnel lift landings now have wall-mounted signs and call buttons. 
 
 ### Interactive Esc map and battle window controls
 Drag any Esc map to pan, scroll to zoom, and press Home to recenter. The fleet, aircraft, player and menu tabs have distinct symbols. In windowed battles you can close the game with the title-bar X from the map, or release the cursor with Alt during play.
+
+### Wayfarer missile terminal and destroyer refit
+Mark a point on Wayfarer’s chart, choose a missile and review readiness before launching. The fitted wheelhouse is visible in harbor and fleet views, the keel plating is closed and the upper bridge stair trim fits the doorway.
