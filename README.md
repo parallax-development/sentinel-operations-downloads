@@ -84,3 +84,6 @@ Fleet One and Harbor One now wear their own call signs on the imported MH-60R ex
 
 ### Bridge switch response
 Helm and display switches show your input immediately in multiplayer. Push buttons spring back faster, and the red safety covers pivot on visible hinge pins.
+
+### Fitted camera lenses and bridge landing
+Use the wheel to set the fitted lens from 1x to 8x and hold RMB for extra zoom. Island buildings retain detail when magnified, and the upper bridge stairwell has a continuous painted bulkhead and ceiling.
