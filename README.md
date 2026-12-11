@@ -90,3 +90,6 @@ Use the wheel to set the fitted lens from 1x to 8x and hold RMB for extra zoom. 
 
 ### Wayfarer bridge and flying weather
 Wayfarer has square-mounted terminals and a closed stairwell door surround. The helicopter cabin has a clear aisle and the rotors sweep smoothly at speed. Watch for wingtip trails on planes and descending rotor mist in wet weather.
+
+### Seahawk flight and Wayfarer seakeeping
+Fleet One and Harbor One move smoothly between multiplayer updates. Wayfarer follows swells beneath the bow, stern and beam, carrying its bridge and helicopter pad with the hull.
