@@ -43,3 +43,7 @@ Version 0.10.203 smooths fleet movement through uneven match updates and brings 
 ### Carrier launch hold
 
 In 0.10.231, use **HOLD ALL** at any bridge flight console to pause carrier launches. Select aircraft and plot their departures in the carrier menu. Press **HOLD ALL** again to release the queued flights with their routes intact.
+
+### Automatic carrier air cover
+
+In 0.10.232, set carrier base defense to **Automatic** and arm an AA bank to cover friendly aircraft. Bridge chairs allow you to walk through them. Press **Esc** to leave your chair. Aircraft now move smoothly along the launcher, and propellers animate between multiplayer updates.
