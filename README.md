@@ -78,3 +78,6 @@ The MH-60R now uses Aviation Gazetteer's free Seahawk model with folding rotors 
 
 ### Fleet One pickup
 Call Fleet One from the helm or the Esc menu aboard Resolute, Wayfarer and Headland. The transport flies to the calling ship's landing pad for pickup.
+
+### Passenger Seahawk
+Fleet One and Harbor One now wear their own call signs on the imported MH-60R exterior. The sliding cabin door opens for boarding, and the passenger cameras are fitted to the new airframe.
