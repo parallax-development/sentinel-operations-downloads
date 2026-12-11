@@ -87,3 +87,6 @@ Helm and display switches show your input immediately in multiplayer. Push butto
 
 ### Fitted camera lenses and bridge landing
 Use the wheel to set the fitted lens from 1x to 8x and hold RMB for extra zoom. Island buildings retain detail when magnified, and the upper bridge stairwell has a continuous painted bulkhead and ceiling.
+
+### Wayfarer bridge and flying weather
+Wayfarer has square-mounted terminals and a closed stairwell door surround. The helicopter cabin has a clear aisle and the rotors sweep smoothly at speed. Watch for wingtip trails on planes and descending rotor mist in wet weather.
