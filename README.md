@@ -47,3 +47,7 @@ In 0.10.231, use **HOLD ALL** at any bridge flight console to pause carrier laun
 ### Automatic carrier air cover
 
 In 0.10.232, set carrier base defense to **Automatic** and arm an AA bank to cover friendly aircraft. Bridge chairs allow you to walk through them. Press **Esc** to leave your chair. Aircraft now move smoothly along the launcher, and propellers animate between multiplayer updates.
+
+### Campaign and carrier update
+
+Open Campaign to start or continue the selected quadrant. Fleet & crew and Clan & harbors group the remaining operations. Flight crews now walk up from the carrier stairwell, and the interior has new sea-green and ivory paint.
