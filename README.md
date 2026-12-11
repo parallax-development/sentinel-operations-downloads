@@ -69,3 +69,6 @@ Mark a point on Wayfarer’s chart, choose a missile and review readiness before
 
 ### Wayfarer range chart and shared reload
 Hover over the missile chart for distance and range status. The chart shows island contours and the 20 km boundary. All stations share a 10-second reload after each successful launch.
+
+### Wayfarer campaign save compatibility
+The destroyer range chart and shared 10-second reload now support existing campaign saves, including saves made with 0.10.239.
