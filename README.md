@@ -75,3 +75,6 @@ The destroyer range chart and shared 10-second reload now support existing campa
 
 ### Carrier MH-60R Seahawk
 The MH-60R now uses Aviation Gazetteer's free Seahawk model with folding rotors and tail, custom squadron markings and carrier-configured equipment.
+
+### Fleet One pickup
+Call Fleet One from the helm or the Esc menu aboard Resolute, Wayfarer and Headland. The transport flies to the calling ship's landing pad for pickup.
