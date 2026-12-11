@@ -81,3 +81,6 @@ Call Fleet One from the helm or the Esc menu aboard Resolute, Wayfarer and Headl
 
 ### Passenger Seahawk
 Fleet One and Harbor One now wear their own call signs on the imported MH-60R exterior. The sliding cabin door opens for boarding, and the passenger cameras are fitted to the new airframe.
+
+### Bridge switch response
+Helm and display switches show your input immediately in multiplayer. Push buttons spring back faster, and the red safety covers pivot on visible hinge pins.
