@@ -96,3 +96,6 @@ Fleet One and Harbor One move smoothly between multiplayer updates. Wayfarer fol
 
 ### Bridge watch and Seahawk cabin
 Wayfarer has upright bridge instruments, Headland rides the swell, and the Seahawk has a fitted cabin. Each bridge has a fleet-arrival speaker with a personal mute control. Arrivals are always recorded in the ship log.
+
+### Bridge wall speakers
+Each bridge now has a round PA loudspeaker on the aft bulkhead, with a separate mute switch below it. Fleet arrivals remain in the ship log while your speaker is muted.
