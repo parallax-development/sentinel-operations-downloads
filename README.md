@@ -60,3 +60,6 @@ Ship switches keep the selected setting during multiplayer confirmation. Shore-p
 
 ### Carrier lift landings and window passages
 All seven personnel lift landings now have wall-mounted signs and call buttons. The sloped lining beneath the chart-deck windows meets the bulkheads at both ends of the port and starboard passages.
+
+### Interactive Esc map and battle window controls
+Drag any Esc map to pan, scroll to zoom, and press Home to recenter. The fleet, aircraft, player and menu tabs have distinct symbols. In windowed battles you can close the game with the title-bar X from the map, or release the cursor with Alt during play.
