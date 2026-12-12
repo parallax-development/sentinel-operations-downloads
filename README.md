@@ -151,3 +151,7 @@ All eight quadrants contain 15 campaign islands. Rival carriers send out recon a
 ### Rival amphibious fleets
 
 Vesper and Tempest sail with a carrier, destroyer and amphibious assault carrier. Their landing craft put marines ashore to capture island relays. Crews can intercept landings and recapture lost islands.
+
+### Contested beaches and airfield waypoint chains
+
+Vesper and Tempest fight over rival-held islands throughout a running quadrant. Look for rival operations on the ESC map. At the vehicle terminal, click or drag a land-based plane onto the chart, then click to place successive waypoints on the same sortie.
