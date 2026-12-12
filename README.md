@@ -127,3 +127,7 @@ Headland's four boats now ride the flooded well together. Watch the utility craf
 ### Haven Chain chart and open-sea encounters
 
 Press Esc at sea or in clan harbor to see the whole sector. Open-water crossings can bring a distress call, rival patrols, or a cyclone with a navigable eye. Resolute's mast light and the fleet's waterline and dusk lighting are also updated.
+
+### Wayfarer escort watch and smoother incoming fire
+
+An empty Wayfarer can help engage enemy ships with its bow gun. Cannon shells pass through point defense, and multiplayer animates incoming shells and cruise missiles between updates.
