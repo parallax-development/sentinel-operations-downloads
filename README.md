@@ -117,3 +117,6 @@ Open Multiplayer and choose Rejoin fleet to board your current deployment. Solo 
 
 ### Headland bridge and navigation lights
 Headland has fitted TV consoles, an enclosed stair landing and sliding lift doors. Each bridge can switch its navigation lights on or off. Lights remain visible across the water and change with the viewing angle and weather.
+
+### Inside Headland
+Headland's bridge consoles have fitted worktops and the personnel lift has a clear shaft through the flight deck. Explore the mess serving line, stacked crew berths, vehicle stowage bays and numbered mooring stations above the landing craft.
