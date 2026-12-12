@@ -99,3 +99,6 @@ Wayfarer has upright bridge instruments, Headland rides the swell, and the Seaha
 
 ### Bridge wall speakers
 Each bridge now has a round PA loudspeaker on the aft bulkhead, with a separate mute switch below it. Fleet arrivals remain in the ship log while your speaker is muted.
+
+### Headland stern and Seahawk cockpit
+Both Seahawk pilots are visible through the windshield. Headland’s stern walkways meet the sloped hull, and sea ambience follows passengers onto Wayfarer and Headland.
