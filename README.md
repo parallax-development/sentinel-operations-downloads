@@ -111,3 +111,6 @@ Take the personnel lift between the well deck, flight deck and bridge, or follow
 
 ### Headland lift landings
 Headland has enclosed lift landings on all three decks and a sliding weather door between the island and the flight deck. The briefing room now has oak furniture and woven seat cushions.
+
+### Solo campaign and fleet rejoin
+Open Multiplayer and choose Rejoin fleet to board your current deployment. Solo campaign starts or continues your personal voyage in the selected quadrant, even when you belong to a clan.
