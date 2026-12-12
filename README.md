@@ -155,3 +155,7 @@ Vesper and Tempest sail with a carrier, destroyer and amphibious assault carrier
 ### Contested beaches and airfield waypoint chains
 
 Vesper and Tempest fight over rival-held islands throughout a running quadrant. Look for rival operations on the ESC map. At the vehicle terminal, click or drag a land-based plane onto the chart, then click to place successive waypoints on the same sortie.
+
+### Infantry movement and beach firefights
+
+Marines move individually during beach fights and pause to fire. Each firing attempt can hit or miss. In 1,800 four-on-four tests, the median fight lasted 42 to 48 seconds depending on the distance.
