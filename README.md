@@ -147,3 +147,7 @@ Six additional roaming patrols sail the island routes. New encounters can approa
 ### Carrier air patrols and expanded quadrants
 
 All eight quadrants contain 15 campaign islands. Rival carriers send out recon aircraft while their fighters patrol, and scouts can report contacts to the air wing.
+
+### Rival amphibious fleets
+
+Vesper and Tempest sail with a carrier, destroyer and amphibious assault carrier. Their landing craft put marines ashore to capture island relays. Crews can intercept landings and recapture lost islands.
