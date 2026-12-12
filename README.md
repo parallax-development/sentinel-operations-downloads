@@ -114,3 +114,6 @@ Headland has enclosed lift landings on all three decks and a sliding weather doo
 
 ### Solo campaign and fleet rejoin
 Open Multiplayer and choose Rejoin fleet to board your current deployment. Solo campaign starts or continues your personal voyage in the selected quadrant, even when you belong to a clan.
+
+### Headland bridge and navigation lights
+Headland has fitted TV consoles, an enclosed stair landing and sliding lift doors. Each bridge can switch its navigation lights on or off. Lights remain visible across the water and change with the viewing angle and weather.
