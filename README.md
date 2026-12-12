@@ -163,3 +163,7 @@ Marines move individually during beach fights and pause to fire. Each firing att
 ### Infantry fire and fall animations
 
 Brief muzzle flashes and short tapered tracers now originate from shouldered rifles. Marines carry their stride through turns, buckle when hit and remain where they fall, including on other crews’ screens.
+
+### Infantry grip and fall animations
+
+Both hands now track the weapon as marines carry and shoulder it. Downed marines lose their footing, fold at the knees and settle onto the beach.
