@@ -131,3 +131,7 @@ Press Esc at sea or in clan harbor to see the whole sector. Open-water crossings
 ### Wayfarer escort watch and smoother incoming fire
 
 An empty Wayfarer can help engage enemy ships with its bow gun. Cannon shells pass through point defense, and multiplayer animates incoming shells and cruise missiles between updates.
+
+### Fleet air watch and bridge terminals
+
+Open-sea voyages can encounter a 15-drone raid. Headland now carries its own CIWS, Wayfarer takes the forward station, and aircraft terminals have a direct altitude selector.
