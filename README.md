@@ -108,3 +108,6 @@ The Seahawk now carries two seated helicopter pilots in sage flight suits with f
 
 ### Aboard Headland
 Take the personnel lift between the well deck, flight deck and bridge, or follow the enclosed island stairs. Hold RMB to zoom while walking and switch between first person and the shoulder camera to see your uniform.
+
+### Headland lift landings
+Headland has enclosed lift landings on all three decks and a sliding weather door between the island and the flight deck. The briefing room now has oak furniture and woven seat cushions.
