@@ -159,3 +159,7 @@ Vesper and Tempest fight over rival-held islands throughout a running quadrant. 
 ### Infantry movement and beach firefights
 
 Marines move individually during beach fights and pause to fire. Each firing attempt can hit or miss. In 1,800 four-on-four tests, the median fight lasted 42 to 48 seconds depending on the distance.
+
+### Infantry fire and fall animations
+
+Brief muzzle flashes and short tapered tracers now originate from shouldered rifles. Marines carry their stride through turns, buckle when hit and remain where they fall, including on other crews’ screens.
