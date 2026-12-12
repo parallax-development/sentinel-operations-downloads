@@ -102,3 +102,6 @@ Each bridge now has a round PA loudspeaker on the aft bulkhead, with a separate 
 
 ### Headland stern and Seahawk cockpit
 Both Seahawk pilots are visible through the windshield. Headland’s stern walkways meet the sloped hull, and sea ambience follows passengers onto Wayfarer and Headland.
+
+### Seahawk flight crew
+The Seahawk now carries two seated helicopter pilots in sage flight suits with flight helmets, visors, gloves and flotation collars. You can see the same aircrew through the windscreen and from the passenger seats.
