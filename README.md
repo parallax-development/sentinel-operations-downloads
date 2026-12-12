@@ -135,3 +135,7 @@ An empty Wayfarer can help engage enemy ships with its bow gun. Cannon shells pa
 ### Fleet air watch and bridge terminals
 
 Open-sea voyages can encounter a 15-drone raid. Headland now carries its own CIWS, Wayfarer takes the forward station, and aircraft terminals have a direct altitude selector.
+
+### Missile intercept timing
+
+Close-in interceptions of island and ship missiles now keep their intended position through long simulation steps.
