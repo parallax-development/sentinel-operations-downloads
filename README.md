@@ -167,3 +167,7 @@ Brief muzzle flashes and short tapered tracers now originate from shouldered rif
 ### Infantry grip and fall animations
 
 Both hands now track the weapon as marines carry and shoulder it. Downed marines lose their footing, fold at the knees and settle onto the beach.
+
+### Fleet terminal controls
+
+Bridge, airbase and landing screens use clipped-corner keys, brass selection marks and visible press feedback. HQ counters and departure dialogs share the same controls.
