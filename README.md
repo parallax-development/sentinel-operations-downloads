@@ -139,3 +139,7 @@ Open-sea voyages can encounter a 15-drone raid. Headland now carries its own CIW
 ### Missile intercept timing
 
 Close-in interceptions of island and ship missiles now keep their intended position through long simulation steps.
+
+### Open-sea patrols
+
+Six additional roaming patrols sail the island routes. New encounters can approach from either side or astern. Sea Watch now reports a bearing and estimated distance.
