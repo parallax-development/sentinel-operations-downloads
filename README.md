@@ -143,3 +143,7 @@ Close-in interceptions of island and ship missiles now keep their intended posit
 ### Open-sea patrols
 
 Six additional roaming patrols sail the island routes. New encounters can approach from either side or astern. Sea Watch now reports a bearing and estimated distance.
+
+### Carrier air patrols and expanded quadrants
+
+All eight quadrants contain 15 campaign islands. Rival carriers send out recon aircraft while their fighters patrol, and scouts can report contacts to the air wing.
