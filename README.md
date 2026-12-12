@@ -123,3 +123,7 @@ Headland's bridge consoles have fitted worktops and the personnel lift has a cle
 
 ### Landing craft waterline
 Headland's four boats now ride the flooded well together. Watch the utility craft follow the stern into open seas and ride the swells on their way out and home.
+
+### Haven Chain chart and open-sea encounters
+
+Press Esc at sea or in clan harbor to see the whole sector. Open-water crossings can bring a distress call, rival patrols, or a cyclone with a navigable eye. Resolute's mast light and the fleet's waterline and dusk lighting are also updated.
