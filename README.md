@@ -105,3 +105,6 @@ Both Seahawk pilots are visible through the windshield. Headland’s stern walkw
 
 ### Seahawk flight crew
 The Seahawk now carries two seated helicopter pilots in sage flight suits with flight helmets, visors, gloves and flotation collars. You can see the same aircrew through the windscreen and from the passenger seats.
+
+### Aboard Headland
+Take the personnel lift between the well deck, flight deck and bridge, or follow the enclosed island stairs. Hold RMB to zoom while walking and switch between first person and the shoulder camera to see your uniform.
