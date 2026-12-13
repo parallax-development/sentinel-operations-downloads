@@ -231,3 +231,7 @@ Plot a waypoint and click 01 to circle. Add more points with Shift and drag the 
 ### Aircraft Optics on the Tactical Map
 
 Click an airborne plane on the tactical map or use its Optics button. O switches between the camera and terminal. Tab toggles the chart. E or Esc returns to your existing patrol.
+
+### Air Watch and Optics
+
+The Hawkeye now accepts defensive equipment only. Fighter hits give clearer damage feedback. The aircraft camera keeps more detail at distance and the electronic alert is quieter.
