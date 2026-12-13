@@ -187,3 +187,7 @@ The destroyer weapons station opens directly onto a level chart with magazine, t
 ### fleet supply catalogue
 
 Browse ship stores and air-wing parts by platform and mount, and compare the in-game blast radius of eight named missiles.
+
+### plain terminal backgrounds
+
+The shop, aircraft workbench and Ship Design studio now use plain model backdrops.
