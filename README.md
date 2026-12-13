@@ -171,3 +171,7 @@ Both hands now track the weapon as marines carry and shoulder it. Downed marines
 ### Fleet terminal controls
 
 Bridge, airbase and landing screens use clipped-corner keys, brass selection marks and visible press feedback. HQ counters and departure dialogs share the same controls.
+
+### Fleet rejoin, air patrols and flight deck
+
+Rejoin a deployed fleet directly from the harbor. Close a clan airfield route at home to start a patrol. Carrier roster cards show each aircraft, island vegetation follows the weather, and the starboard blast deflector clears the deck elevator.
