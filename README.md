@@ -191,3 +191,7 @@ Browse ship stores and air-wing parts by platform and mount, and compare the in-
 ### plain terminal backgrounds
 
 The shop, aircraft workbench and Ship Design studio now use plain model backdrops.
+
+### aircraft parts and bridge PA
+
+Rotate airframes and individual aircraft parts at the supply counter. Fleet arrivals and spoken watch messages now share a bridge loudspeaker effect.
