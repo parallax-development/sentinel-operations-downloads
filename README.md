@@ -211,3 +211,7 @@ Visit Fleet Outfitting in your clan HQ to collect island income, preview ship up
 ### Island Computers
 
 Use Fleet Outfitting at clan HQ or visit a captured island command center through the Base guide. Requisition stock, fit ships, and equip assigned aircraft and drones. Leaders can assign aircraft and promote officers in Crew duty.
+
+### Carrier Vehicle Terminal
+
+Use Resolute vehicle control to open the flight deck, well deck, fitting lab or tactical map with keys 1-4. Ctrl-click units to group them, Shift-click to chain points, drag nodes to revise the route, and press L to loop. Press Tab for bridge controls. Officers load service packs in the Stores category at clan HQ.
