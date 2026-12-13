@@ -175,3 +175,7 @@ Bridge, airbase and landing screens use clipped-corner keys, brass selection mar
 ### Fleet rejoin, air patrols and flight deck
 
 Rejoin a deployed fleet directly from the harbor. Close a clan airfield route at home to start a patrol. Carrier roster cards show each aircraft, island vegetation follows the weather, and the starboard blast deflector clears the deck elevator.
+
+### Fresh clan campaign and fleet exteriors
+
+Create or join a new clan in the fresh multiplayer campaign. Clan-island ships use their battle-mode silhouettes, enemy groups have restored hull finishes, and destroyers share an updated main gun report.
