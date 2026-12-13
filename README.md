@@ -179,3 +179,7 @@ Rejoin a deployed fleet directly from the harbor. Close a clan airfield route at
 ### Fresh clan campaign and fleet exteriors
 
 Create or join a new clan in the fresh multiplayer campaign. Clan-island ships use their battle-mode silhouettes, enemy groups have restored hull finishes, and destroyers share an updated main gun report.
+
+### Wayfarer weapons terminal
+
+The destroyer weapons station opens directly onto a level chart with magazine, target and launch controls grouped beside it.
