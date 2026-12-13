@@ -227,3 +227,7 @@ Inspect the new silhouettes in the supply catalog and fitting lab. The Super Hor
 ### Instant Waypoints and Patrols
 
 Plot a waypoint and click 01 to circle. Add more points with Shift and drag the last back to an earlier node to patrol the route. Multiplayer draws edits immediately while the server confirms them.
+
+### Aircraft Optics on the Tactical Map
+
+Click an airborne plane on the tactical map or use its Optics button. O switches between the camera and terminal. Tab toggles the chart. E or Esc returns to your existing patrol.
