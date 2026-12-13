@@ -223,3 +223,7 @@ Select the E-2D on Resolute to plot an unarmed patrol and see its live sensor co
 ### Aircraft Silhouettes
 
 Inspect the new silhouettes in the supply catalog and fitting lab. The Super Hornets, strike jet, carrier drone, Tern, Heron, Pipit and Porter have revised models. Existing purchases and squadron assignments carry over.
+
+### Instant Waypoints and Patrols
+
+Plot a waypoint and click 01 to circle. Add more points with Shift and drag the last back to an earlier node to patrol the route. Multiplayer draws edits immediately while the server confirms them.
