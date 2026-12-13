@@ -195,3 +195,7 @@ The shop, aircraft workbench and Ship Design studio now use plain model backdrop
 ### aircraft parts and bridge PA
 
 Rotate airframes and individual aircraft parts at the supply counter. Fleet arrivals and spoken watch messages now share a bridge loudspeaker effect.
+
+### aircraft fittings
+
+Aircraft parts sit closer to each airframe, with slimmer fittings in flight and updated 3D shop previews.
