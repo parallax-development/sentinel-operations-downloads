@@ -207,3 +207,7 @@ Wayfarer has a cleaner weapons chart, steady close-up displays and clearer statu
 ### Clan Armory
 
 Visit Fleet Outfitting in your clan HQ to collect island income, preview ship upgrades and requisition up to two escort destroyers. This release also smooths Esc map movement.
+
+### Island Computers
+
+Use Fleet Outfitting at clan HQ or visit a captured island command center through the Base guide. Requisition stock, fit ships, and equip assigned aircraft and drones. Leaders can assign aircraft and promote officers in Crew duty.
