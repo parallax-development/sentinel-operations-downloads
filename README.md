@@ -219,3 +219,7 @@ Use Resolute vehicle control to open the flight deck, well deck, fitting lab or 
 ### Fleet Air Watch
 
 Select the E-2D on Resolute to plot an unarmed patrol and see its live sensor coverage. Inspect the revised well deck vehicles in the fitting lab. This update also adds motion-driven engine layers and delayed distant sounds.
+
+### Aircraft Silhouettes
+
+Inspect the new silhouettes in the supply catalog and fitting lab. The Super Hornets, strike jet, carrier drone, Tern, Heron, Pipit and Porter have revised models. Existing purchases and squadron assignments carry over.
