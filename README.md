@@ -183,3 +183,7 @@ Create or join a new clan in the fresh multiplayer campaign. Clan-island ships u
 ### Wayfarer weapons terminal
 
 The destroyer weapons station opens directly onto a level chart with magazine, target and launch controls grouped beside it.
+
+### fleet supply catalogue
+
+Browse ship stores and air-wing parts by platform and mount, and compare the in-game blast radius of eight named missiles.
