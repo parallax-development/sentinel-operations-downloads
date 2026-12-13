@@ -215,3 +215,7 @@ Use Fleet Outfitting at clan HQ or visit a captured island command center throug
 ### Carrier Vehicle Terminal
 
 Use Resolute vehicle control to open the flight deck, well deck, fitting lab or tactical map with keys 1-4. Ctrl-click units to group them, Shift-click to chain points, drag nodes to revise the route, and press L to loop. Press Tab for bridge controls. Officers load service packs in the Stores category at clan HQ.
+
+### Fleet Air Watch
+
+Select the E-2D on Resolute to plot an unarmed patrol and see its live sensor coverage. Inspect the revised well deck vehicles in the fitting lab. This update also adds motion-driven engine layers and delayed distant sounds.
