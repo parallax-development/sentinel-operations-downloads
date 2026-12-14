@@ -239,3 +239,7 @@ The Hawkeye now accepts defensive equipment only. Fighter hits give clearer dama
 ### Clan Operations and Flight Deck
 
 Join your clan fleet from Multiplayer > Clan hub. Manage members and invites there. The vehicle tactical map now brings together carrier flights, Headland transports, and forward airbase operations.
+
+### Clan Settings and Join Requests
+
+Configure recruitment from Clan Hub, review incoming requests and customize your clan identity. Existing requests stay available when a clan closes.
